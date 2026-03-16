@@ -1,0 +1,4 @@
+name: Simply-Events
+version: '0.0.1'
+main: John_plugins.simplyEvents.SimplyEvents
+api-version: '1.21'
